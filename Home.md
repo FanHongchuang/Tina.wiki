@@ -13,7 +13,7 @@
 
 * [脚上编码器电机](https://github.com/FanHongchuang/Tina/wiki/%E8%84%9A%E4%B8%8A%E7%BC%96%E7%A0%81%E5%99%A8%E7%94%B5%E6%9C%BA(12V-%E5%87%8F%E9%80%9F%E6%AF%94:-1:210))
 
-* [头部、腕部电机]()
+* [头部、腕部电机](https://github.com/FanHongchuang/Tina/wiki/%E5%A4%B4%E9%83%A8%E3%80%81%E8%85%95%E9%83%A8%E7%94%B5%E6%9C%BA(12V-12rpm-))
 
 
 
