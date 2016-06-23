@@ -20,9 +20,9 @@
 ## 传感器
 * [电位器WDD35D4](https://github.com/FanHongchuang/Tina/wiki/WDD35D4)<br>
 
-* [国产SC4521N B10K 60MM直滑推拉电位器/行程45MM2-1功放调音台]()
+* [国产SC4521N B10K 60MM直滑推拉电位器/行程45MM2-1功放调音台](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.Ehy0d2&id=45493627341&_u=pnt24adcb4f)
 
-* [直滑推拉电位器B10K 调光台电位器5公分 调音台推子50MM单声道]()
+* [直滑推拉电位器B10K 调光台电位器5公分 调音台推子50MM单声道](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.Ehy0d2&id=35882888109&_u=pnt24adfcd0)
 
 
 ## 眼睛
