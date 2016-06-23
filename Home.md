@@ -1,5 +1,6 @@
 # WDD35D4-5K-上海盘卓
-
+产品链接：[http://www.pandsensor.com/product/html/88.html](http://www.pandsensor.com/product/html/88.html)<br>
+淘宝链接：[https://item.taobao.com/item.htm?spm=a1z09.2.0.0.WeUIsS&id=521931452435&_u=nnt24ad6857](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.WeUIsS&id=521931452435&_u=nnt24ad6857)<br><br>
 WDD35D4系列<br>
 标准阻值范围：1K，2K，3K，5K(Ω)<br>
 总阻公差： ±15%<br>
