@@ -18,7 +18,7 @@
 
 
 ## 传感器
-* [电位器WDD35D4](https://github.com/FanHongchuang/Tina/wiki/WDD35D4)<br>
+* [电位器WDD35D4](https://github.com/FanHongchuang/Tina/wiki/%E6%97%8B%E8%BD%AC%E5%BC%8F%E7%94%B5%E4%BD%8D%E5%99%A8)<br>
 
 * [国产SC4521N B10K 60MM直滑推拉电位器/行程45MM2-1功放调音台](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.Ehy0d2&id=45493627341&_u=pnt24adcb4f)
 
@@ -32,4 +32,3 @@
 * [12V 10AH锂电池]()
 
 * [蓄电池12V 2.6AH 20W(卖蓄电池的人说是30W，但是只能当20W用)]()
-
