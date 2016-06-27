@@ -24,6 +24,8 @@
 
 * [直滑推拉电位器B10K 调光台电位器5公分 调音台推子50MM单声道](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.Ehy0d2&id=35882888109&_u=pnt24adfcd0)
 
+* [红外避障传感器](https://github.com/FanHongchuang/Tina/wiki/%E7%BA%A2%E5%A4%96%E9%81%BF%E9%9A%9C%E4%BC%A0%E6%84%9F%E5%99%A8%EF%BC%88E18-D80NK-5V%EF%BC%89)
+
 
 ## 眼睛
 * [OLED](https://github.com/FanHongchuang/Tina/wiki/OLED)
