@@ -26,7 +26,7 @@
 
 * [红外避障传感器](https://github.com/FanHongchuang/Tina/wiki/%E7%BA%A2%E5%A4%96%E9%81%BF%E9%9A%9C%E4%BC%A0%E6%84%9F%E5%99%A8%EF%BC%88E18-D80NK-5V%EF%BC%89)
 
-*[红外循迹传感器](https://github.com/FanHongchuang/Tina/wiki/%E7%BA%A2%E5%A4%96%E5%BE%AA%E8%BF%B9%E4%BC%A0%E6%84%9F%E5%99%A8%EF%BC%88TCRT5000-5V%EF%BC%89)
+* [红外循迹传感器](https://github.com/FanHongchuang/Tina/wiki/%E7%BA%A2%E5%A4%96%E5%BE%AA%E8%BF%B9%E4%BC%A0%E6%84%9F%E5%99%A8%EF%BC%88TCRT5000-5V%EF%BC%89)
 
 
 ## 眼睛
