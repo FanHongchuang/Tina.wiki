@@ -28,6 +28,8 @@
 
 * [红外循迹传感器](https://github.com/FanHongchuang/Tina/wiki/%E7%BA%A2%E5%A4%96%E5%BE%AA%E8%BF%B9%E4%BC%A0%E6%84%9F%E5%99%A8%EF%BC%88TCRT5000-5V%EF%BC%89)
 
+* [超声波模块](https://github.com/FanHongchuang/Tina/wiki/%E8%B6%85%E5%A3%B0%E6%B3%A2%E6%A8%A1%E5%9D%97%EF%BC%88HC-SR04%EF%BC%89)
+
 
 ## 眼睛
 * [OLED](https://github.com/FanHongchuang/Tina/wiki/OLED)
