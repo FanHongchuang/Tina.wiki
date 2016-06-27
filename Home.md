@@ -30,6 +30,8 @@
 
 * [超声波模块](https://github.com/FanHongchuang/Tina/wiki/%E8%B6%85%E5%A3%B0%E6%B3%A2%E6%A8%A1%E5%9D%97%EF%BC%88HC-SR04%EF%BC%89)
 
+* [槽型光耦模块（肩关节限位用）](https://github.com/FanHongchuang/Tina/wiki/%E6%A7%BD%E5%9E%8B%E5%85%89%E8%80%A6%E6%A8%A1%E5%9D%97)
+
 
 ## 眼睛
 * [OLED](https://github.com/FanHongchuang/Tina/wiki/OLED)
