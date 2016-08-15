@@ -40,3 +40,6 @@
 * [12V 10AH锂电池](https://github.com/FanHongchuang/Tina/wiki/12V-10Ah-%E9%94%82%E7%94%B5%E6%B1%A0)
 
 * [蓄电池12V 2.6AH 20W(卖蓄电池的人说是30W，但是只能当20W用)](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.OuYDmC&id=36006074495&_u=oneg06ua80b)
+
+## 功放及扬声器
+
