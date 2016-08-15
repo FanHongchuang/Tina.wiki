@@ -44,6 +44,6 @@
 ## 功放及扬声器
 * [功放（PAM8610）](https://github.com/FanHongchuang/Tina/wiki/%E5%8A%9F%E6%94%BE%EF%BC%88PAM8610%EF%BC%89)
 
-*[8欧10W扬声器](https://github.com/FanHongchuang/Tina/wiki/8%E6%AC%A710W%E6%89%AC%E5%A3%B0%E5%99%A8)
+* [8欧10W扬声器](https://github.com/FanHongchuang/Tina/wiki/8%E6%AC%A710W%E6%89%AC%E5%A3%B0%E5%99%A8)
 
-*[4欧15W扬声器](https://github.com/FanHongchuang/Tina/wiki/4%E6%AC%A715W%E6%89%AC%E5%A3%B0%E5%99%A8)
+* [4欧15W扬声器](https://github.com/FanHongchuang/Tina/wiki/4%E6%AC%A715W%E6%89%AC%E5%A3%B0%E5%99%A8)
