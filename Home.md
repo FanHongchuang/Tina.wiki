@@ -7,6 +7,8 @@
 
 * [脚部电机](https://github.com/FanHongchuang/Tina/wiki/%E8%84%9A%E9%83%A8%E7%94%B5%E6%9C%BA%EF%BC%88RK-3530-12V-78RPM%EF%BC%89)
 
+* [底盘编码器电机](https://github.com/FanHongchuang/Tina/wiki/底盘编码器电机)
+
 下面是之前用过的电机
 ----------------------
 * [膝关节电机](https://github.com/FanHongchuang/Tina/wiki/%E8%86%9D%E5%85%B3%E8%8A%82%E7%94%B5%E6%9C%BA(12V-37rpm))
